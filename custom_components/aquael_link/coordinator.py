@@ -730,7 +730,12 @@ class AquaelLinkCoordinator(DataUpdateCoordinator):
         device_registry = dr.async_get(self.hass)
         device_entry = device_registry.async_get_device({(DOMAIN, self.config_entry.entry_id)})
         if device_entry:
-            updates = {"sw_version": data.get("version")}
+            version = data.get("version")
+            if isinstance(version, dict):
+                # Some devices (e.g. Hypermax) report the version as a dict
+                # of components; the device registry needs a string.
+                version = ", ".join(f"{k} {v}" for k, v in version.items())
+            updates = {"sw_version": version}
             registry_name = data.get("user_device_name") or data.get("device_name")
             if registry_name and not _looks_like_aquael_identifier(registry_name):
                 updates["name"] = registry_name

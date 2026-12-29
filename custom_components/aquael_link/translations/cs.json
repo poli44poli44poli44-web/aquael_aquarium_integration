@@ -1,0 +1,165 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Přidat zařízení Aquael Link",
+        "description": "Vyberte nalezené zařízení ze seznamu, nebo ho přidejte ručně zadáním IP adresy.",
+        "data": {
+          "device_choice": "Zařízení",
+          "ip_address": "IP adresa",
+          "device_name": "Název zařízení",
+          "add_to_panel": "Přidat do panelu Aquael Link"
+        },
+        "data_description": {
+          "device_choice": "Vyberte nalezené zařízení, nebo zvolte ruční zadání.",
+          "ip_address": "Vyžadováno jen při ručním přidání zařízení.",
+          "device_name": "Volitelný název zobrazený v Home Assistantu.",
+          "add_to_panel": "S vaším souhlasem se podporovaná zařízení zobrazí jako dlaždice v panelu Aquael Link."
+        }
+      }
+    },
+    "error": {
+      "ip_required": "Při ručním přidání zařízení je IP adresa povinná.",
+      "cannot_detect_device_type": "Nelze zjistit typ zařízení. Zkontrolujte IP adresu a ověřte, že je zařízení připojené k síti.",
+      "cannot_connect": "Nelze se připojit k zařízení. Zkontrolujte IP adresu a síť.",
+      "unknown": "Neočekávaná chyba. Zkontrolujte logy Home Assistantu."
+    },
+    "abort": {
+      "already_configured": "Toto zařízení už je v Home Assistantu nastavené."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "rssi": {
+        "name": "Signál Wi-Fi"
+      },
+      "ip_address": {
+        "name": "IP adresa"
+      },
+      "mac": {
+        "name": "MAC adresa"
+      },
+      "version": {
+        "name": "Verze firmwaru"
+      },
+      "water": {
+        "name": "Teplota vody"
+      },
+      "ambient": {
+        "name": "Okolní teplota"
+      },
+      "sample_interval": {
+        "name": "Interval měření"
+      },
+      "cal_water": {
+        "name": "Kalibrace – voda"
+      },
+      "cal_ambient": {
+        "name": "Kalibrace – okolí"
+      },
+      "range_down": {
+        "name": "Dolní mez upozornění"
+      },
+      "range_up": {
+        "name": "Horní mez upozornění"
+      },
+      "output_1_state": {
+        "name": "Výstup 1 – surový stav"
+      },
+      "output_2_state": {
+        "name": "Výstup 2 – surový stav"
+      },
+      "filter_current_temperature": {
+        "name": "Teplota ve filtru"
+      },
+      "filter_static_temperature": {
+        "name": "Cílová teplota"
+      },
+      "filter_static_efficiency": {
+        "name": "Výkon filtru"
+      },
+      "mode": {
+        "name": "Provozní režim"
+      },
+      "protocol": {
+        "name": "Protokol"
+      },
+      "water_sensor_flooded": {
+        "name": "Senzor zaplavení"
+      }
+    },
+    "switch": {
+      "output_1": {
+        "name": "Výstup 1"
+      },
+      "output_2": {
+        "name": "Výstup 2"
+      },
+      "alarms_enabled": {
+        "name": "Automatický režim"
+      },
+      "pump_enabled": {
+        "name": "Čerpadlo"
+      },
+      "thermostat_enabled": {
+        "name": "Termostat"
+      },
+      "notification_enabled": {
+        "name": "Upozornění"
+      },
+      "add_to_panel": {
+        "name": "Panel Aquael Link"
+      }
+    },
+    "select": {
+      "output_1_mode_select": {
+        "name": "Režim výstupu 1"
+      },
+      "output_2_mode_select": {
+        "name": "Režim výstupu 2"
+      },
+      "notification_language": {
+        "name": "Jazyk upozornění"
+      },
+      "notification_unit": {
+        "name": "Jednotka teploty"
+      }
+    },
+    "button": {
+      "identify": {
+        "name": "Identifikovat zařízení"
+      },
+      "reset": {
+        "name": "Resetovat zařízení"
+      }
+    },
+    "number": {
+      "cal_water": {
+        "name": "Kalibrace – voda"
+      },
+      "cal_ambient": {
+        "name": "Kalibrace – okolí"
+      },
+      "range_down": {
+        "name": "Dolní mez upozornění"
+      },
+      "range_up": {
+        "name": "Horní mez upozornění"
+      },
+      "sample_interval": {
+        "name": "Interval měření"
+      },
+      "filter_static_efficiency": {
+        "name": "Výkon filtru"
+      },
+      "filter_static_temperature": {
+        "name": "Cílová teplota"
+      }
+    },
+    "text": {
+      "device_name": {
+        "name": "Název zařízení"
+      }
+    }
+  }
+}
